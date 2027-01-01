@@ -43,11 +43,10 @@ button{font:inherit}
  .book{margin:14px auto 12px}
  .page{grid-template-columns:1fr;grid-template-rows:minmax(0,39%) minmax(0,61%)}
  .media-panel:after{background:linear-gradient(180deg,transparent 70%,rgba(27,25,30,.35))}
- .content-panel{padding:clamp(18px,5vw,30px) clamp(20px,6vw,32px) 42px;justify-content:flex-start;overflow-y:auto;scrollbar-width:none}
- .content-panel::-webkit-scrollbar{display:none}
+ .content-panel{padding:clamp(18px,5vw,30px) clamp(20px,6vw,32px) 42px;justify-content:flex-start;overflow:hidden}
  .chapter{font-size:8px;margin:0 0 12px}
  .page-title{font-size:clamp(29px,8vw,42px);margin:0 0 12px;line-height:.98}
- .page-text{font-size:clamp(16px,4.4vw,20px);line-height:1.42}
+ .page-text{font-size:clamp(16px,4.4vw,20px);line-height:1.42;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:6;overflow:hidden}
  .page-ornament{margin-top:18px}
  .page-index{bottom:13px;right:22px;font-size:12px}
  .edge-glow{display:none}
