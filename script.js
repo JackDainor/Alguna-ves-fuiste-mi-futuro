@@ -195,3 +195,20 @@ pagesRoot.addEventListener("touchend", event => {
 renderPages();
 prevBtn.disabled = true;
 nextBtn.disabled = pagesData.length <= 1;
+
+
+// La guía aparece antes de entrar al libro en cada visita.
+const welcomeScreen = document.getElementById("welcomeScreen");
+const bookShell = document.getElementById("bookShell");
+const enterBookBtn = document.getElementById("enterBookBtn");
+
+enterBookBtn.addEventListener("click", () => {
+  welcomeScreen.classList.add("welcome-leaving");
+  welcomeScreen.style.opacity = "0";
+  welcomeScreen.style.transition = "opacity .45s ease";
+  window.setTimeout(() => {
+    welcomeScreen.hidden = true;
+    bookShell.hidden = false;
+    bookShell.focus?.();
+  }, 460);
+});
