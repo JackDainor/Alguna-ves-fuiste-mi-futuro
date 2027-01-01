@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111014">
+  <meta name="description" content="Un libro personal, página a página.">
+  <title>A ti, que alguna vez fuiste mi futuro…</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="book-shell">
+    <header class="topbar">
+      <a class="wordmark" href="#" aria-label="Inicio del libro">A VECES, LOS RECUERDOS</a>
+      <span class="top-note">UN LIBRO PERSONAL</span>
+    </header>
+
+    <section class="book" aria-label="Libro digital">
+      <div id="pages" class="pages" aria-live="polite"></div>
+      <div class="edge-glow" aria-hidden="true"></div>
+    </section>
+
+    <footer class="controls">
+      <button class="nav-button" id="prevBtn" type="button" aria-label="Página anterior">
+        <span aria-hidden="true">←</span><span class="button-word">ANTERIOR</span>
+      </button>
+      <div class="page-status">
+        <span id="pageNumber">01</span>
+        <span class="status-line"></span>
+        <span id="pageTotal">06</span>
+      </div>
+      <div id="dots" class="dots" aria-label="Ir a una página"></div>
+      <button class="nav-button next-button" id="nextBtn" type="button" aria-label="Página siguiente">
+        <span class="button-word">SIGUIENTE</span><span aria-hidden="true">→</span>
+      </button>
+    </footer>
+    <p class="keyboard-hint">USA LAS FLECHAS DEL TECLADO O DESLIZA PARA PASAR DE PÁGINA</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
