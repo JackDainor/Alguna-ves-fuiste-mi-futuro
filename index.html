@@ -12,25 +12,50 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main class="book-shell">
+  <section class="welcome-screen" id="welcomeScreen" aria-labelledby="welcomeTitle">
+    <div class="welcome-card">
+      <p class="welcome-kicker">ANTES DE COMENZAR</p>
+      <h1 id="welcomeTitle">Cómo recorrer<br>este pequeño libro</h1>
+      <p class="welcome-intro">Unas indicaciones sencillas para disfrutar cada página con calma.</p>
+      <div class="guide-list">
+        <div class="guide-item">
+          <span class="guide-symbol">← →</span>
+          <div><strong>Avanza y retrocede</strong><p>Usa las flechas de abajo para cambiar de página. En computadora también puedes usar las flechas del teclado.</p></div>
+        </div>
+        <div class="guide-item">
+          <span class="guide-symbol">↔</span>
+          <div><strong>En el teléfono</strong><p>Desliza el dedo hacia la izquierda para avanzar y hacia la derecha para volver.</p></div>
+        </div>
+        <div class="guide-item">
+          <span class="guide-symbol">●</span>
+          <div><strong>Ve a una página concreta</strong><p>Toca uno de los pequeños indicadores de la parte inferior para saltar directamente a esa página.</p></div>
+        </div>
+        <div class="guide-item">
+          <span class="guide-symbol">▶</span>
+          <div><strong>Cuando encuentres un video</strong><p>Usa sus controles para reproducirlo, pausarlo o ajustar el volumen. Al cambiar de página, el video se pausa.</p></div>
+        </div>
+      </div>
+      <p class="welcome-note">Tómate tu tiempo. No hay prisa para leer.</p>
+      <button class="enter-button" id="enterBookBtn" type="button">ENTRAR AL LIBRO <span aria-hidden="true">→</span></button>
+    </div>
+    <span class="welcome-footer">UNA HISTORIA CONTADA PÁGINA A PÁGINA</span>
+  </section>
+
+  <main class="book-shell" id="bookShell" hidden>
     <header class="topbar">
       <a class="wordmark" href="#" aria-label="Inicio del libro">A VECES, LOS RECUERDOS</a>
       <span class="top-note">UN LIBRO PERSONAL</span>
     </header>
-
     <section class="book" aria-label="Libro digital">
       <div id="pages" class="pages" aria-live="polite"></div>
       <div class="edge-glow" aria-hidden="true"></div>
     </section>
-
     <footer class="controls">
       <button class="nav-button" id="prevBtn" type="button" aria-label="Página anterior">
         <span aria-hidden="true">←</span><span class="button-word">ANTERIOR</span>
       </button>
       <div class="page-status">
-        <span id="pageNumber">01</span>
-        <span class="status-line"></span>
-        <span id="pageTotal">06</span>
+        <span id="pageNumber">01</span><span class="status-line"></span><span id="pageTotal">06</span>
       </div>
       <div id="dots" class="dots" aria-label="Ir a una página"></div>
       <button class="nav-button next-button" id="nextBtn" type="button" aria-label="Página siguiente">
